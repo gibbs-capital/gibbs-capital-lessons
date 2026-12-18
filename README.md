@@ -20,4 +20,4 @@ This repository is separate from gibbs-capital-cartoon.
 
 ## Packet
 
-The working packet from gibbs-capital-cartoon (`chatgpt-packet/`) has not been copied here yet. The GitHub web UI could not transfer its files, including the reference images and video, so there is no `packet/` folder in this repository yet.
+The `packet/` folder holds the production packet: style, voice, video list, references, and proof.
