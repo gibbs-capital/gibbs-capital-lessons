@@ -1,10 +1,14 @@
 # gibbs-capital-lessons
 
+
 Video lessons for Gibbs Capital — the restarted cartoon video lessons series, starting with Episode 1 "The Invisible Jar".
+
 
 This repository is separate from gibbs-capital-cartoon.
 
+
 ## Rules for the series
+
 
 - Family only.
 - NOTHING is published to YouTube.
@@ -14,10 +18,21 @@ This repository is separate from gibbs-capital-cartoon.
 - No CTA cards.
 - No personal names.
 
+
 ## Episodes
 
+
 - Episode 1 — "The Invisible Jar"
+- Episode 2 — "Seven Keys"
+- Episode 3 — "Buy the Whole Farm"
+- Episode 4 — "Circle of Competence"
+- Episode 5 — "The Lemonade Stand That Lost Money"
+- Episode 6 — "Cash in the Barn"
+- Episode 7 — "Borrowed Seeds"
+- Episode 8 — "Honest Farmhands"
+
 
 ## Packet
+
 
 The `packet/` folder holds the production packet: style, voice, video list, references, and proof.
