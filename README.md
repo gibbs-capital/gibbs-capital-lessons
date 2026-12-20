@@ -30,6 +30,7 @@ This repository is separate from gibbs-capital-cartoon.
 - Episode 6 — "Cash in the Barn"
 - Episode 7 — "Borrowed Seeds"
 - Episode 8 — "Honest Farmhands"
+-  Episode 9 — "P/E: How Many Harvests?"
 
 
 ## Packet
