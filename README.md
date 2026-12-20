@@ -1,14 +1,10 @@
 # gibbs-capital-lessons
 
-
 Video lessons for Gibbs Capital — the restarted cartoon video lessons series, starting with Episode 1 "The Invisible Jar".
-
 
 This repository is separate from gibbs-capital-cartoon.
 
-
 ## Rules for the series
-
 
 - Family only.
 - NOTHING is published to YouTube.
@@ -18,9 +14,7 @@ This repository is separate from gibbs-capital-cartoon.
 - No CTA cards.
 - No personal names.
 
-
 ## Episodes
-
 
 - Episode 1 — "The Invisible Jar"
 - Episode 2 — "Seven Keys"
@@ -30,11 +24,10 @@ This repository is separate from gibbs-capital-cartoon.
 - Episode 6 — "Cash in the Barn"
 - Episode 7 — "Borrowed Seeds"
 - Episode 8 — "Honest Farmhands"
--  Episode 9 — "P/E: How Many Harvests?"
--  Episode 10 — "Adjusted P/E"
-
+- Episode 9 — "P/E: How Many Harvests?"
+- Episode 10 — "Adjusted P/E"
+- Episode 11 — "The Fair Price Isn't the Tag"
 
 ## Packet
-
 
 The `packet/` folder holds the production packet: style, voice, video list, references, and proof.
