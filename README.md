@@ -31,6 +31,7 @@ This repository is separate from gibbs-capital-cartoon.
 - Episode 7 — "Borrowed Seeds"
 - Episode 8 — "Honest Farmhands"
 -  Episode 9 — "P/E: How Many Harvests?"
+-  Episode 10 — "Adjusted P/E"
 
 
 ## Packet
