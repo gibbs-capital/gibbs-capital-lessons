@@ -28,6 +28,8 @@ This repository is separate from gibbs-capital-cartoon.
 - Episode 12 — "Bear, Base, Bull"
 - Episode 13 — "Growth Present"
 - Episode 14 — "PEG Seesaw"
+- Episode 15 — "The Moat"
+- Episode 16 — "Trap Farm"
 
 ## Packet
 The `packet/` folder holds the production packet: style, voice, video list, references, and proof.
