@@ -5,7 +5,6 @@ Video lessons for Gibbs Capital — the restarted cartoon video lessons series, 
 This repository is separate from gibbs-capital-cartoon.
 
 ## Rules for the series
-
 - Family only.
 - NOTHING is published to YouTube.
 - Use the approved 3D Warren/Carrey look from the reference images.
@@ -15,7 +14,6 @@ This repository is separate from gibbs-capital-cartoon.
 - No personal names.
 
 ## Episodes
-
 - Episode 1 — "The Invisible Jar"
 - Episode 2 — "Seven Keys"
 - Episode 3 — "Buy the Whole Farm"
@@ -27,7 +25,9 @@ This repository is separate from gibbs-capital-cartoon.
 - Episode 9 — "P/E: How Many Harvests?"
 - Episode 10 — "Adjusted P/E"
 - Episode 11 — "The Fair Price Isn't the Tag"
+- Episode 12 — "Bear, Base, Bull"
+- Episode 13 — "Growth Present"
+- Episode 14 — "PEG Seesaw"
 
 ## Packet
-
 The `packet/` folder holds the production packet: style, voice, video list, references, and proof.
