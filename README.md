@@ -1,7 +1,3 @@
-# gibbs-capital-lessons
-
-Video lessons for Gibbs Capital — the restarted cartoon video lessons series, starting with Episode 1 "The Invisible Jar".
-
 This repository is separate from gibbs-capital-cartoon.
 
 ## Rules for the series
@@ -40,6 +36,7 @@ This repository is separate from gibbs-capital-cartoon.
 - Episode 22 — "Eight-Year Hold"
 - Episode 23 — "Three Checks"
 - Episode 24 — "Growth Screen Sieve"
+- Episode 25 — "Save First, Spend Second"
 
 ## Packet
 
